@@ -85,7 +85,7 @@ An AI-powered quiz generation platform designed to support students in their lea
 
 ## 🏆 Programs & Achievements
 
-- Solved 300+ coding problems on LeetCode.
+- Solved 800+ coding problems on LeetCode.
 - Participated in Amazon ML Summer School 2024.
 - Participated in GirlScript Summer of Code 2024.
 
