@@ -15,7 +15,7 @@ I enjoy building scalable web applications, solving challenging programming prob
 - 🎓 B.Tech in Computer Science & Engineering – NIT Patna
 - 💻 Full-Stack Developer
 - 🤖 Interested in AI, Machine Learning, NLP, and Generative AI
-- 🧩 Solved 300+ problems on LeetCode
+- 🧩 Solved 800+ problems on LeetCode
 - 🚀 Open to Full-Time Opportunities and Freelance Projects
 - 📍 Indore, Madhya Pradesh, India
 
